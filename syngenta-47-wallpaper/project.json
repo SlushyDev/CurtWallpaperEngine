@@ -1,0 +1,81 @@
+{
+  "contentrating": "Everyone",
+  "description": "#47 Syngenta late model at Five Flags Speedway. Live exhaust flame, passing stadium light, moving track surface and a 24-hour clock.",
+  "file": "index.html",
+  "preview": "preview.jpg",
+  "tags": [
+    "Vehicle"
+  ],
+  "title": "Syngenta #47 - Five Flags Speedway",
+  "type": "web",
+  "version": 0,
+  "visibility": "private",
+  "general": {
+    "properties": {
+      "schemecolor": {
+        "order": 0,
+        "index": 0,
+        "text": "ui_browse_properties_scheme_color",
+        "type": "color",
+        "value": "0.07 0.09 0.16"
+      },
+      "flame": {
+        "type": "slider",
+        "text": "Exhaust flame (%)",
+        "value": 100,
+        "min": 0,
+        "max": 150,
+        "step": 5,
+        "order": 1,
+        "index": 1
+      },
+      "lighting": {
+        "type": "slider",
+        "text": "Track lighting (%)",
+        "value": 100,
+        "min": 0,
+        "max": 150,
+        "step": 5,
+        "order": 2,
+        "index": 2
+      },
+      "motion": {
+        "type": "slider",
+        "text": "Background movement (%)",
+        "value": 100,
+        "min": 0,
+        "max": 150,
+        "step": 5,
+        "order": 3,
+        "index": 3
+      },
+      "atmosphere": {
+        "type": "slider",
+        "text": "Haze and light glow (%)",
+        "value": 100,
+        "min": 0,
+        "max": 150,
+        "step": 5,
+        "order": 4,
+        "index": 4
+      },
+      "showclock": {
+        "type": "bool",
+        "text": "Show clock",
+        "value": true,
+        "order": 5,
+        "index": 5
+      },
+      "clocksize": {
+        "type": "slider",
+        "text": "Clock size (%)",
+        "value": 100,
+        "min": 60,
+        "max": 160,
+        "step": 5,
+        "order": 6,
+        "index": 6
+      }
+    }
+  }
+}
