@@ -1,0 +1,28 @@
+SYNGENTA #47 - FIVE FLAGS SPEEDWAY
+Wallpaper Engine web wallpaper
+
+IMPORT
+1. Extract the ZIP. Keep everything in the "syngenta-47-wallpaper" folder together.
+2. Open Wallpaper Engine and click "Wallpaper Editor" (bottom left).
+3. Drag index.html from the extracted folder onto the "Create Wallpaper" button.
+4. Confirm the name. It now appears under the "Installed" tab. Click it to apply.
+
+OR COPY IT IN BY HAND
+Copy the whole "syngenta-47-wallpaper" folder into
+  ...\Steam\steamapps\common\wallpaper_engine\projects\myprojects\
+then restart Wallpaper Engine. This also keeps the settings sliders ready-made.
+
+SETTINGS (right-hand panel when the wallpaper is selected)
+Exhaust flame, Track lighting, Background movement, Haze and light glow,
+Show clock, Clock size. 100% is the intended look; 0% turns an effect off.
+The frame rate follows Wallpaper Engine > Settings > Performance > FPS.
+
+If you only see the still photo, hardware acceleration (WebGL 2) is not
+available; update the graphics driver.
+
+FILES
+index.html      page                  assets/  original photo + masks
+css/, fonts/    clock styling         js/      animation, clock, settings
+project.json    Wallpaper Engine      preview.jpg
+
+Clock font: Inter Display, SIL Open Font License (fonts/OFL.txt).
